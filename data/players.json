@@ -28,9 +28,9 @@
     "country": "India",
     "type": "Indian",
     "role": "Bowler",
-    "matches": 0,
-    "runs": 0,
-    "wickets": 0,
+    "matches": 158,
+    "runs": 75,
+    "wickets": 187,
     "basePrice": 1.0,
     "auctionSet": 1,
     "auctionSetName": "Marquee Players"
@@ -2668,8 +2668,8 @@
     "country": "India",
     "type": "Indian",
     "role": "Wicket-Keeper",
-    "matches": 0,
-    "runs": 0,
+    "matches": 191,
+    "runs": 5181,
     "wickets": 0,
     "basePrice": 1.0,
     "auctionSet": 5,
@@ -3023,5 +3023,4 @@
     "auctionSet": 5,
     "auctionSetName": "Wicketkeepers"
   }
- 
 ]
