@@ -1,0 +1,11 @@
+{
+  "appId": "com.bidpro.game",
+  "appName": "BidPro",
+  "webDir": "dist",
+  "plugins": {
+    "Nodejs": {
+      "nodeDir": "nodejs",
+      "startMode": "manual"
+    }
+  }
+}
